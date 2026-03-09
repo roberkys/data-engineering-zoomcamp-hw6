@@ -1,0 +1,35 @@
+# Data files
+*.parquet
+*.csv
+!taxi_zone_lookup.csv
+
+# Spark output
+yellow_tripdata_*_repartitioned/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+*.log

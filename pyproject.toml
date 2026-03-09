@@ -1,0 +1,16 @@
+[project]
+name = "spark-homework"
+version = "0.1.0"
+description = "Data Engineering Zoomcamp - Module 6 Homework"
+requires-python = ">=3.10"
+dependencies = [
+    "pyspark>=3.5.0",
+    "pandas>=2.0,<3.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0",
+    "ipython>=8.0",
+]
